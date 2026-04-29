@@ -1,0 +1,8 @@
+Rank,Model,Test RMSE,Test MAE,Test R²
+1,Linear Regression,2.1712,0.5034,0.6842
+2,XGBoost,2.217,0.6995,0.6707
+3,LightGBM,2.2211,0.71,0.6695
+4,MLP Tuned (Grid),2.3691,1.0328,0.624
+5,Random Forest,2.3978,1.1092,0.6149
+6,MLP Baseline,2.4307,1.1241,0.6042
+7,Baseline (Mean),3.867,2.7995,-0.0017

@@ -1,0 +1,4 @@
+Group,N,Mean Score,RMSE,MAE,R²
+Low Income,526,66.93,2.345,1.1433,0.6121
+Medium Income,555,67.57,2.4146,1.052,0.6319
+High Income,241,67.84,2.4719,1.1665,0.5552
